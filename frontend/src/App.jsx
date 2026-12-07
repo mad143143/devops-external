@@ -55,7 +55,7 @@ export default function App() {
   return (
     <div className="page">
       <h1>PulseOps</h1>
-      <p className="sub">Cloud-Native API Monitoring and Incident Management (v2)</p>
+      <p className="sub">Cloud-Native API Monitoring and Incident Management</p>
       {error && <div className="error">{error}</div>}
 
       <div className="cards">
